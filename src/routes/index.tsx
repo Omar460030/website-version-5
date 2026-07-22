@@ -75,7 +75,7 @@ function Nav() {
     <header className="sticky top-0 z-50 border-b border-border/60 bg-background/80 backdrop-blur-lg">
       <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-4 sm:px-6">
         <a href="#accueil" className="flex min-w-0 items-center gap-3">
-          <img src="/logo.png" alt="Résidence Les Terrasses Logo" className="h-11 w-11 shrink-0 rounded-full object-cover shadow-card" />
+          <img src="/hero-building.jpg" alt="Résidence Les Terrasses Logo" className="h-11 w-11 shrink-0 rounded-full object-cover shadow-card" />
           <div className="min-w-0">
             <div className="truncate font-display text-base font-semibold leading-tight text-ink">Résidence Les Terrasses</div>
             <div className="truncate text-[11px] text-muted-foreground font-ar">إقامة السطوح</div>
@@ -477,7 +477,7 @@ function Footer() {
         <div className="grid gap-8 md:grid-cols-3">
           <div>
             <div className="flex items-center gap-3">
-              <img src="/logo.png" alt="Résidence Les Terrasses Logo" className="h-11 w-11 shrink-0 rounded-full object-cover" />
+              <img src="/hero-building.jpg" alt="Résidence Les Terrasses Logo" className="h-11 w-11 shrink-0 rounded-full object-cover" />
               <div>
                 <div className="font-display text-lg text-white">Résidence Les Terrasses</div>
                 <div className="font-ar text-xs text-white/60">إقامة السطوح</div>
