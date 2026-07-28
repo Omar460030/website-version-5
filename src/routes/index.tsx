@@ -9,8 +9,8 @@ const PHONE = "+213 661 20 82 28";
 const OFFICE_MAP = "https://share.google/LN13tLLpHkY16W1G2";
 
 const apartments = [
-  { code: "F3A", tagFr: "1 façade", tagAr: "واجهة واحدة", detailFr: "Grand balcon · 5ᵉ/6ᵉ étage · Vue mer", detailAr: "شرفة كبيرة · الطابق 5/6 · إطلالة على البحر", img: "/plan-f3a.jpg" },
-  { code: "F3B", tagFr: "2 façades", tagAr: "واجهتان", detailFr: "Grand balcon · 5ᵉ/6ᵉ étage · Vue mer", detailAr: "شرفة كبيرة · الطابق 5/6 · إطلالة على البحر", img: "/plan-f3b.jpg" },
+  { code: "F3A", tagFr: "1 façade", tagAr: "واجهة واحدة", detailFr: "Grand balcon · 5ᵉ/6ᵉ étage · Vue mer", detailAr: "شرفة كبيرة · الطابق 5/6 · 15 دقيقة عن البحر", img: "/plan-f3a.jpg" },
+  { code: "F3B", tagFr: "2 façades", tagAr: "واجهتان", detailFr: "Grand balcon · 5ᵉ/6ᵉ étage · Vue mer", detailAr: "شرفة كبيرة · الطابق 5/6 · 15 دقيقة عن البحر", img: "/plan-f3b.jpg" },
   { code: "F3C", tagFr: "2 façades", tagAr: "واجهتان", detailFr: "Configuration lumineuse · Traversant", detailAr: "تصميم مضيء · شقة عابرة", img: "/plan-f3c.jpg" },
   { code: "F4",  tagFr: "2 façades", tagAr: "واجهتان", detailFr: "Grand balcon · Espace généreux", detailAr: "شرفة كبيرة · مساحة واسعة", img: "/plan-f4.jpg" },
 ];
